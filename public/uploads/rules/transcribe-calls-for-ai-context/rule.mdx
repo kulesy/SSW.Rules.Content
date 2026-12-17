@@ -1,0 +1,131 @@
+---
+type: rule
+title: Do you transcribe your calls for AI?
+uri: transcribe-calls-for-ai-context
+categories:
+  - category: categories/communication/rules-to-better-meetings.mdx
+  - category: categories/artificial-intelligence/rules-to-better-agentic-engineering.mdx
+authors:
+  - title: Anton Polkanov
+    url: 'https://www.ssw.com.au/people/anton-polkanov'
+  - title: Penny Walker
+    url: 'https://www.ssw.com.au/people/penny-walker'
+  - title: Hajir Lesani
+    url: 'https://www.ssw.com.au/people/hajir-lesani'
+  - title: Tiago Araujo
+    url: 'https://www.ssw.com.au/people/tiago-araujo'
+  - title: Brady Stroud
+    url: 'https://www.ssw.com.au/people/brady-stroud'
+  - title: Gordon Beeming
+    url: 'https://www.ssw.com.au/people/gordon-beeming'
+related:
+  - rule: public/uploads/rules/ai-meeting-note-takers/rule.mdx
+  - rule: public/uploads/rules/consent-to-record/rule.mdx
+  - rule: public/uploads/rules/record-teams-meetings/rule.mdx
+  - rule: public/uploads/rules/record-your-sales-meetings/rule.mdx
+  - rule: public/uploads/rules/end-conversations-with-an-action/rule.mdx
+  - rule: public/uploads/rules/keep-the-why-from-ai-assisted-development/rule.mdx
+  - rule: public/uploads/rules/store-sensitive-information-securely/rule.mdx
+guid: af723550-eaa2-44fd-a41e-fea63caafc6a
+seoDescription: 'Run an AI note-taker on every call, keep the full transcript on your machine and point your AI agent at it.'
+created: 2026-11-24T22:46:51.000Z
+createdBy: Gordon Beeming
+lastUpdated: 2026-12-03T06:55:22.583Z
+lastUpdatedBy: Gordon Beeming
+archivedreason: null
+---
+
+On the first call with a new client, they explain how their systems fit together, who owns what, and what has gone wrong before. It is far more than anyone can write down. A week later half of it is gone, and the AI agent helping with the project never heard any of it.
+
+Run an AI note-taker on every call, keep the full transcript, and point your AI agent at it. Everything the client has said becomes context your agent can use.
+
+<endIntro />
+
+<youtubeEmbed url="https://www.youtube.com/embed/AmpWj36Von4" description="Video: Do you transcribe your calls for AI? | Adam Cogan | SSW Rules (3 min)" />
+
+## Stop typing notes by hand
+
+Typing notes during a call costs more than it gives back:
+
+* **Hard to keep up** - People talk faster than anyone types, so the notes have gaps
+* **You stop contributing** - The person taking notes is half out of the conversation
+* **More work later** - The notes still need tidying up and sending around
+
+An AI note-taker captures every word and has a transcript and a summary ready seconds after the call ends, so you can stay in the conversation.
+
+## Keep the transcript, not just the summary
+
+A summary is someone else's guess at what mattered. The detail you need 3 weeks later, like a field name, a deadline or a throwaway "we tried that in 2022", is usually the detail the summary dropped.
+
+<boxEmbed
+  style="greybox"
+  body={<>
+    **Summary:** The client described their current architecture and integration points. Action: the team to review.
+  </>}
+  figurePrefix="bad"
+  figure="A summary loses the detail, so nobody can answer 'which system sends the orders?' later"
+/>
+
+<boxEmbed
+  style="greybox"
+  body={<>
+    The client is still explaining their system on the call. A developer gives the transcript so far to their AI agent and asks for an architecture diagram, then shares it with the team in the back channel. Everyone is on the same page before the call ends.
+  </>}
+  figurePrefix="good"
+  figure="The full transcript gives the agent enough to draw the client's system while the call is still running"
+/>
+
+The summary still has a job. Send it to the attendees after the call so everyone has the same [agreed actions](/end-conversations-with-an-action). Keep the transcript for yourself and your agent.
+
+## Ask for consent every time
+
+Tell everyone on the call that you are transcribing it and why, and wait for a yes. See [Do you ask for consent to record a Teams meeting?](/consent-to-record)
+
+* **Bot-less note-takers give no warning** - Tools that listen to your laptop's audio don't join the call, so nobody sees a "recording started" banner. Telling people is your job
+* **Already recorded** - If someone has started the Teams recording or transcription, everyone already knows the call is being captured. Mention your note-taker anyway
+* **In person** - Ask before you start a recorder or open your laptop
+* **If anyone says no** - Turn it off and [take notes by hand](/take-effective-notes)
+
+## Which note-taker should you use?
+
+See [Do you use AI note-takers in your meetings?](/ai-meeting-note-takers) for how the tools compare and why we recommend Yogurt.
+
+## Keep transcripts on your machine
+
+Calls contain things that should not spread: pricing, people's names, opinions about a vendor, sometimes a password read out loud. Keep transcripts in a local folder per client, outside any repository:
+
+```text
+~/notes/
+  northwind/
+    2026-11-19-spec-review-kickoff.md
+    2026-11-21-integration-walkthrough.md
+  contoso/
+    2026-11-20-sprint-review.md
+```
+
+* **One file per call** - Name it with the date and the topic
+* **Don't commit raw transcripts** - Anything in a repository is shared with everyone who can clone it. If a transcript belongs with the code, like a [Sprint Review](/keep-the-why-from-ai-assisted-development), review it and remove anything confidential first
+* **Follow the client's rules** - If the client restricts where their data can go, that covers transcripts too. See [Do you store sensitive information securely?](/store-sensitive-information-securely)
+
+## Point your AI agent at the folder
+
+Transcripts only help if your agent reads them. They can also include passwords or other sensitive information spoken on the call. Pointing your agent at the folder means that text may be sent to the model, so review the files and redact secrets first.
+
+Tell it where they are in your [personal instructions file](/claude-local-md), not the shared [AGENTS.md](/write-agents-md), because the folder exists only on your machine:
+
+```markdown
+## Client context
+- Call transcripts for this project: ~/notes/northwind/
+- Search them before asking me what the client said or wants
+```
+
+<boxEmbed
+  style="greybox"
+  body={<>
+    **Prompt:** Draft the integration options for the order sync.
+    
+    The agent searches the transcripts, finds that the client ruled out nightly batch jobs in the kickoff call, and proposes only event-based options.
+  </>}
+  figurePrefix="good"
+  figure="The agent already knows what the client said, so nobody has to repeat it"
+/>

@@ -4,7 +4,7 @@ type: rule
 title: Do you have a design system?
 uri: design-system
 categories:
-  - category: categories/artificial-intelligence/rules-to-better-ai-assisted-development.mdx
+  - category: categories/artificial-intelligence/rules-to-better-agentic-engineering.mdx
   - category: categories/design/rules-to-better-designers.mdx
 authors:
   - title: Jayden Alchin
@@ -51,12 +51,15 @@ You usually feel the pain before you can name it. Common signs:
 
 ## What a design system contains
 
-| Part                  | What it is                                                                                                                              |
-| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| **Tokens**            | The small, reusable decisions underneath everything: color, spacing, fonts, radius. Define them once and every component inherits them. |
-| **Component library** | Buttons, inputs, modals, and patterns, with their variants and usage rules.                                                             |
-| **Documentation**     | Usage guidelines, dos and don'ts, examples, and live demos.                                                                             |
-| **Governance**        | Clear ownership, a contribution process, handoff tools, and semantic versioning to manage updates.                                      |
+| Part              | What it is                                                                                                                                                          |
+| ----------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Foundations**   | The shared visual decisions (color, typography, spacing, radius, icons) and the rules for using them. Define them once as tokens and every component inherits them. |
+| **Components**    | Buttons, inputs, modals, and more, with their variants and usage rules.                                                                                             |
+| **Patterns**      | Recurring layouts or workflows built from components (e.g. forms, empty states).                                                                                    |
+| **Documentation** | Usage guidelines, dos and don'ts, examples, and live demos.                                                                                                         |
+| **Governance**    | Clear ownership, a contribution process, handoff tools, and semantic versioning to manage updates.                                                                  |
+
+The names vary between systems (Foundations, Styles, Primitives), but the split is the same. See the [SSW Design System](https://design.ssw.com.au), [Atlassian](https://atlassian.design/foundations) and [IBM Carbon](https://www.carbondesignsystem.com/building-blocks/foundations/color/overview) for examples.
 
 ## The 5 levels
 
@@ -66,7 +69,7 @@ You usually feel the pain before you can name it. Common signs:
 | ----- | ------------------------ | ------------------------------------------------------------------------------------------------------------------ |
 | **1** | **Design Library**       | A design file (e.g. Figma) with consistent styles and reusable components like buttons and inputs.                 |
 | **2** | **Documented System**    | Usage guidelines, naming conventions, dos and don'ts, accessibility notes, and basic governance.                   |
-| **3** | **Design-Dev Alignment** | Tokens mapped to code, creating a shared language for color, spacing, type, and other foundational styles.         |
+| **3** | **Design-Dev Alignment** | Tokens mapped to code, creating a shared language for the foundations: color, spacing, type, and more.             |
 | **4** | **Coded Components**     | Components live in code (e.g. Storybook) and match the design library.                                             |
 | **5** | **Scalable Ecosystem**   | Formal governance, versioning, a contribution model, changelogs, and multi-product use, often with its own portal. |
 
@@ -83,11 +86,11 @@ You usually feel the pain before you can name it. Common signs:
 
 These are all great examples of level 5 design systems:
 
-* **[SSW Design System](https://design.ssw.com.au/)** - Tokens, coded components, and usage rules built to design and build from
-* **[Atlassian Design System](https://atlassian.design/)** - Tokens, patterns, tone of voice, and code
-* **[Google Material Design](https://m3.material.io/)** - Theming, deep docs, and ready-to-use code
-* **[IBM Carbon](https://carbondesignsystem.com/)** - Enterprise-level, open source, and WCAG-compliant
-* **[Shadcn](https://ui.shadcn.com/)** - Headless components + Tailwind, great for custom styling and modern UIs
+* **[SSW Design System](https://design.ssw.com.au)** - Foundations, coded components, and usage rules built to design and build from
+* **[Atlassian Design System](https://atlassian.design)** - Tokens, patterns, tone of voice, and code
+* **[Google Material Design](https://m3.material.io)** - Theming, deep docs, and ready-to-use code
+* **[IBM Carbon](https://carbondesignsystem.com)** - Enterprise-level, open source, and WCAG-compliant
+* **[Shadcn](https://ui.shadcn.com)** - Headless components + Tailwind, great for custom styling and modern UIs
 * **[Shopify Polaris](https://shopify.dev/docs/api/app-home/web-components)** - Design, content, and accessibility all in one
 * **[Wise Design](https://wise.design/design-at-wise/get-started)** - Multi-brand theming, shared tokens, and flexible components
 
@@ -99,7 +102,7 @@ Agentic workflows let developers cover more ground at record speed. Without a sy
 
 A coded design system changes what the agent has to work with. Instead of inventing components, it assembles ones you have already designed, reviewed, and tested.
 
-We built ours in Storybook **[https://design.ssw.com.au](https://design.ssw.com.au/)** which our agents read through MCP. This is what pulls our real components into context.
+We built ours in Storybook **[https://design.ssw.com.au](https://design.ssw.com.au)** which our agents read through MCP. This is what pulls our real components into context.
 
 ## How to set up a design system
 
@@ -109,8 +112,8 @@ You do not need the whole thing on day one. Most teams start with a handful of s
 2. **Choose a direction** - Build a bespoke system from the ground up, or adopt an open-source one and tweak it to match your brand
 3. **Define your tokens** - Start with the color, spacing, and type values unique to your brand
 4. **Build your first components** - Focus on core UI elements: header, footer, buttons, input fields
-5. **Get the tokens into code** - Tools like [Style Dictionary](https://styledictionary.com/) can push your tokens into code
-6. **Move the components into code too** - Somewhere both developers and agents can pull from, like [Storybook](https://storybook.js.org/)
+5. **Get the tokens into code** - Tools like [Style Dictionary](https://styledictionary.com) can push your tokens into code
+6. **Move the components into code too** - Somewhere both developers and agents can pull from, like [Storybook](https://storybook.js.org)
 7. **Document as you go** - Usage notes, examples, and versioning
 8. **Set up ownership and checks** - Decide who maintains it, then add visual regression and accessibility audits so it stays honest
 

@@ -15,6 +15,8 @@ authors:
     url: 'https://www.ssw.com.au/people/brittany-lawrence'
   - title: Seth Daily
     url: 'https://www.ssw.com.au/people/seth-daily'
+  - title: Ian Hoffman
+    url: 'https://www.ssw.com.au/people/ian-hoffman'
 redirects:
   - do-you-use-buffer-to-post-on-social-media
   - do-you-use-buffer-to-post-to-social-media
@@ -29,85 +31,111 @@ lastUpdatedByEmail: PennyWalker@ssw.com.au
 archivedreason: null
 ---
 
-Social media management tools are a must-have marketing tool these days. They are software, web applications and apps that help a company to successfully manage content and engagement across different social networks. These tools offer many helpful features, like content scheduling, social analytics, teams collaboration, content creation, and many more.
-
-We will go through a few options you can choose - each has different plans/prices and features that suit different businesses needs.
+When a team publishes across several social networks, copying posts into each network takes time. If drafts and feedback live in different places, it’s easy to publish an old link or miss a reviewer’s correction. A social media management tool gives the team one place to draft, review, schedule, and track posts.
 
 <endIntro />
 
-## Ocoya
+## What to look for in a social media management tool
 
-Teams that value a straight-forward interface and a low monthly cost often choose **Ocoya**. It covers the essentials with a visual post designer, AI-assisted captions, multi-platform calendar, and a public REST API.
-
-* Calendar UI - drag-and-drop posts across connected profiles
-* AI tools - suggest hashtags and draft captions in-line
-* Automate-able - REST API access for custom workflows. Useful for connecting code/low-code tools like n8n. See [Do you automate tasks with low-code tools and AI?](https://www.ssw.com.au/rules/low-code-and-ai)
-* Budget-friendly – suitable for freelancers small teams, or anybody that needs a simple tool
-
-<imageEmbed alt="Image" size="large" showBorder={false} figurePrefix="good" figure="Ocoya’s calendar view" src="/uploads/rules/post-using-social-media-management-tools/ocoya-calendar.jpg" />
-
-### When Ocoya is **not** ideal
-
-* If you need deep social listening, advanced customer-service inboxes or paid-ads management, full-suite platforms like **Sprout Social** or **Hootsuite** deliver those features and more at a higher price.
-* Analytics - Ocoya does not currently show analytics for social media platforms.
-  Workarounds include pulling analytics directly from the social media sites, or building custom reports in a tool like Data Looker Studio.
+* **Individual accounts and permissions** - Give each teammate their own login and access to the channels they work on. You can remove access when someone leaves without rotating a shared password
+* **Shared drafts and scheduling** - Keep the copy, links, and media together. Start with one draft, tailor it to each network, and schedule the versions from a shared calendar
+* **Review and attribution** - Choose a tool that lets teammates leave feedback, edit drafts, and request approval. Look for attribution so the team can see who drafted or approved a post and knows who to ask about a change
+* **API and MCP access** - Use an API to pass content from an existing workflow into the publishing queue. Use Model Context Protocol (MCP) to let an AI assistant create or revise drafts in the tool. Keep the review step so a teammate can check what goes out
+* **Shared engagement reporting** - Check reactions, comments, and shares in one dashboard where supported. Use the network’s own analytics for metrics the shared tool doesn’t provide
 
 ## Buffer
 
-<youtubeEmbed url="https://youtu.be/XTZwgMB_x8w" description="Video: Buffer for Social Media" />
+[Buffer](https://buffer.com) brings ideas, drafts, scheduling, and reporting into one workspace. A teammate can save an idea, prepare versions for each channel, and submit the drafts for review. After publishing, the team can check how the posts performed in Buffer Insights.
 
-Buffer is a great tool for managing multiple social media accounts across a range of sites such as Facebook, Instagram, LinkedIn, and Twitter.
+<youtubeEmbed url="https://youtu.be/XTZwgMB_x8w" description="Video: Penny Walker demonstrates Buffer for social media (5 min 8 sec)" />
 
-It allows you to choose which accounts to post to, can post to multiple social media accounts at once, and even lets you write and schedule your posts to be released over the course of a day or even over the next few weeks, so you don't need to be at your computer while maintaining an online presence. It also offers URL shortening and provides analytics so you can track the success of your posts across multiple sites.
+### Buffer tip 1: Give each person their own login
 
-You can either visit the [Buffer website](https://buffer.com/) or install the Buffer extension for your browser that sits next to the address bar of your browser.
+On Buffer’s Team plan, invite each teammate to the organization and give them access to the channels they work on. Collaborators can prepare drafts and request approval. An Admin or a Creator with approval permissions can review, edit, and approve them. Individual logins let you see who created a post and give reviewers a person to follow up with. See [Buffer’s guide to inviting teammates](https://support.buffer.com/en-us/articles/adding-users-and-setting-up-permissions-ixjiLpe2fd).
 
-<imageEmbed alt="Image" size="large" showBorder={false} figurePrefix="none" figure="To use the Buffer app from your browser, simply click the symbol" src="/uploads/rules/post-using-social-media-management-tools/buffer-browser-extension.jpg" />
+<imageEmbed alt="Buffer account menu showing a shared info@ email address on the Essentials plan with 19 channels" size="medium" showBorder={false} figurePrefix="bad" figure="Bad example - A shared info@ login on the Essentials plan. Every action looks like it came from the same person" src="/uploads/rules/post-using-social-media-management-tools/buffer-shared-login-essentials-plan.png" />
 
-<imageEmbed alt="Image" size="large" showBorder={false} figurePrefix="none" figure="You can select as many Social Media accounts as required and post to each platform at once using Buffer. You can also use the &#x22;Customize for each network&#x22; button to modify the content for each platform before you post it" src="/uploads/rules/post-using-social-media-management-tools/post-example.png" />
+### Buffer tip 2: Avoid repetitive cross-platform edits
 
-The content of your posts should be consistent across accounts. When making a post that exceeds the character limit of a site such as Twitter, you should write a separate, shorter version of the post to send to that site only. You can also use the "Customize for each network" button on Buffer to modify the content to better suit the platform for each post. This means that you could write the content for a Tweet and then modify it to remove things like #Hashtags to post it to LinkedIn where they don't make sense.
+Get the shared copy, link, and media approved before selecting channels. Then select the channels and use **Customize for each network** in the same composer to tailor the copy before saving. See [Buffer’s scheduling guide](https://support.buffer.com/en-us/articles/scheduling-posts-4Qdld7giAZ).
 
-<imageEmbed alt="Image" size="large" showBorder={false} figurePrefix="bad" figure="Only Tweeting using Twitter alone and not using a scheduler to post across the different media platforms at once. This is time-consuming!" src="/uploads/rules/post-using-social-media-management-tools/tweet-example.jpg" />
+<boxEmbed style="greybox" body={<>
+Start with one post linking to [Do you automate tasks with low-code tools and AI?](/low-code-and-ai). In the same composer, tailor the caption for LinkedIn and X.
 
-<imageEmbed alt="Image" size="large" showBorder={false} figurePrefix="good" figure="Posting using Buffer to modify your content between platforms - much faster than posting individually to each platform every time" src="/uploads/rules/post-using-social-media-management-tools/Buffer2.jpg" />
+* **LinkedIn** - “Which part of your social media workflow takes the most manual work? Here’s how to use low-code tools and AI to draft posts for a teammate to review.”
+* **X** - “Use low-code tools and AI to draft social posts, then have a teammate review them before they go live.”
+</>} figurePrefix="good" figure="Good example - Approve the shared copy and link once, then tailor the captions in one composer" />
 
-### #Hashtags
+Once you save separate drafts, a change to shared copy or links may need to be made in each draft. The TinaCMS test posts below show what those separate drafts look like.
 
-Hashtags are used across social sites such as Twitter, Instagram and LinkedIn to identify a keyword or topic of interest and facilitate a search for similar posts on the topic.
+<imageEmbed alt="Buffer Drafts tab showing the same 'Good morning! This is a test' post saved as separate drafts for TinaCMS, tinacms_ and other channels" size="large" showBorder={false} figurePrefix="bad" figure="Bad example - The same post saved as a separate draft for every channel. Every change must be made in each draft" src="/uploads/rules/post-using-social-media-management-tools/buffer-duplicate-drafts.png" />
 
-Establish a short #hashtag that can be easily associated with your brand, company, or campaign and ensure this #hashtag is used consistently across social networks, along with any other keywords relevant to the content of your post.
+### Buffer tip 3: Use the API and MCP for collaborative editing
 
-For more on SSW #Hashtags, check out [Do you know how to use hashtags?](/do-you-know-to-use-hash-tags)
+Connect an AI assistant to Buffer through MCP, or use the Buffer API from a workflow that already has the copy and links. For example, ask the assistant to find the unpublished drafts for an AI automation article and replace the article link in each one. Check that it updated the intended drafts before requesting approval.
 
-### Custom URL shortening
+Use your own Buffer connection or personal API key. The integration acts with your permissions, so a Collaborator can prepare drafts while an authorized teammate can review and approve them. See [Buffer’s guide to connecting automation tools and AI assistants](https://support.buffer.com/en-us/articles/connecting-buffer-to-automation-tools-and-ai-assistants-MMoXpjDEEo) and the [Buffer API documentation](https://developers.buffer.com/).
 
-Buffer uses bit.ly for shortening URLs. You can create custom URLs at no cost by joining bit.ly and going into Settings | Advanced. This will allow even your shortened URL to carry your unique brand without the look of a long, untidy URL.
+### Buffer tip 4: Track engagement with Tags and Insights
 
-For more on bit.ly and URL shortening, check out [Rules to Better bit.ly](/rules-to-better-bit-ly).
+Apply a Buffer tag such as **AI automation** to posts about the same campaign or topic. Tags organize posts inside Buffer. Filter Insights by tag and channel to see how the posts performed where engagement data is available. See [Buffer’s guide to Tags](https://support.buffer.com/en-us/articles/creating-and-managing-tags-2XU5Rft4ri) and [Buffer’s guide to Insights](https://support.buffer.com/en-us/articles/using-insights-in-buffer-x4gLauQU5a).
 
-**Tip:** Buffer does not tag people on Facebook or Linkedin. You will need to manually go to the Facebook/Linkedin post and edit it to tag the people you want.
+### Buffer tip 5: Configure link shortening by channel
 
-## SocialPilot
+If you want shorter links, enable link shortening for the relevant channel in Buffer’s settings. Buffer supports `buff.ly` on eligible channels and leaves links at their original length by default. See [Buffer’s guide to link shortening](https://support.buffer.com/en-us/articles/shortening-and-unshortening-links-dgev2p41yY).
+
+### Buffer tip 6: Capture a page with the browser extension
+
+Open a page you want to share, such as the [SSW AI consulting page](https://www.ssw.com.au/consulting/artificial-intelligence), and select the Buffer icon in Chrome.
+
+<imageEmbed alt="Buffer toolbar menu in Chrome showing Create Post and Save Idea" size="large" showBorder={false} figurePrefix="none" figure="The Buffer extension offers two ways to capture the page" src="/uploads/rules/post-using-social-media-management-tools/buffer-extension-menu.png" />
+
+**Create Post** opens the Buffer composer in a new tab and fills in the page title and link. Select your channels, edit the copy, and save it as a draft for review.
+
+<imageEmbed alt="Buffer composer in a new tab with the AI consulting page title and link already entered" size="large" showBorder={false} figurePrefix="none" figure="Create Post adds the page title and link to the composer" src="/uploads/rules/post-using-social-media-management-tools/buffer-extension-create-post.png" />
+
+**Save Idea** opens the **New Idea** editor with the page title and link in the body. Give the idea a title and select **Save Idea** in the editor to keep it for later.
+
+<imageEmbed alt="Buffer New Idea editor with the AI consulting page title and link in the body and a Save Idea button" size="medium" showBorder={false} figurePrefix="none" figure="The New Idea editor lets you add notes before saving the page for later" src="/uploads/rules/post-using-social-media-management-tools/buffer-extension-save-idea.png" />
+
+See [Buffer’s browser extension guide](https://support.buffer.com/en-us/articles/buffer-browser-extension-HysfY1nH9E) for installation instructions.
+
+### Buffer tip 7: Use consistent hashtags
+
+Use the same relevant campaign hashtag across channels where it fits. Add it to the caption for each network. Use Buffer’s internal Tags to group posts for reporting. See [Do you use and encourage others to use hashtags?](/use-hashtags).
+
+### Buffer tip 8: Check whether you can mention people
+
+Buffer supports mentions of Facebook Pages and eligible LinkedIn profiles. Facebook personal profiles can’t be mentioned through Buffer, and LinkedIn profile mentions depend on the publishing account and the person’s settings. If Buffer can’t add the mention, open the published post on the social network and add it there if the network allows it. See [Buffer’s guide to adding mentions](https://support.buffer.com/articles/adding-mentions-tags-in-posts-ulm0tGb2Ej).
+
+## Alternative tools
+
+### Ocoya
+
+[Ocoya](https://www.ocoya.com/) combines a visual post designer, AI-assisted captions, and a calendar for scheduling posts across connected profiles. Its REST API can connect publishing to existing workflows.
+
+<imageEmbed alt="Ocoya calendar view with scheduled posts across connected profiles" size="large" showBorder={false} figurePrefix="none" figure="Ocoya’s calendar view" src="/uploads/rules/post-using-social-media-management-tools/ocoya-calendar.jpg" />
+
+### SocialPilot
 
 A SaaS product, [SocialPilot](https://www.socialpilot.co/) is another really cost-effective option with many features, even under their most basic plan. They offer functionalities like a social media calendar, a social inbox, social media analytics, client and team management.
 
-They allow you to connect to social media platforms such as TikTok, Instagram, Facebook, LinkedIn, Twitter and Google My Business. SocialPilot also integrates with platforms like Zapier, Canva, Snip.ly and Bit.ly.
+They allow you to connect to social media platforms such as TikTok, Instagram, Facebook, LinkedIn, X (Twitter) and Google Business Profile. SocialPilot also integrates with platforms like Zapier, Canva, Snip.ly and Bit.ly.
 
-<imageEmbed alt="Image" size="large" showBorder={false} figurePrefix="none" figure="SocialPilot analytics reporting can help you understand better if your content is working towards achieving your goals" src="/uploads/rules/post-using-social-media-management-tools/linkedin-analytics-social-pilot.png" />
+<imageEmbed alt="SocialPilot LinkedIn analytics report with engagement charts" size="large" showBorder={false} figurePrefix="none" figure="SocialPilot analytics reporting can help you understand better if your content is working towards achieving your goals" src="/uploads/rules/post-using-social-media-management-tools/linkedin-analytics-social-pilot.png" />
 
-## HootSuite
+### Hootsuite
 
 Available since 2008, [Hootsuite](https://www.hootsuite.com/) is a really complete tool for managing your socials. Besides the basics, Hootsuite also helps keep an eye on the latest social conversations, trends, and brand mentions. Hootsuite offers integration with Zendesk, Canva, Slack, Monday, and others, if you need app integration to manage your social media. Hootsuite also offers training through Hootsuite Academy’s industry-recognized certifications, depending on the plan your company chooses.
 
 However, all of that comes at a price, and Hootsuite is one of the most expensive options.
 
-<imageEmbed alt="Image" size="large" showBorder={false} figurePrefix="none" figure="Hootsuite also has OwlyWriter - an AI powered social media writer & content ideas tool" src="/uploads/rules/post-using-social-media-management-tools/Automation-Hero_1__1_.png" />
+<imageEmbed alt="Hootsuite OwlyWriter AI writing social media post ideas" size="large" showBorder={false} figurePrefix="none" figure="Hootsuite also has OwlyWriter - an AI powered social media writer & content ideas tool" src="/uploads/rules/post-using-social-media-management-tools/Automation-Hero_1__1_.png" />
 
-## Sprout Social
+### Sprout Social
 
-Out in the market since 2010, [Sprout Social](https://sproutsocial.com/) is an all-in-one social media management platform, with product tools from Publishing and Scheduling to Employee Advocacy. Sprout Social allows you to connect to many networks Facebook, Twitter, Instagram, LinkedIn, YouTube, Pinterest, Tripadvisor and even Glassdoor.
+Out in the market since 2010, [Sprout Social](https://sproutsocial.com/) is an all-in-one social media management platform, with product tools from Publishing and Scheduling to Employee Advocacy. Sprout Social allows you to connect to many networks, including Facebook, X, Instagram, LinkedIn, YouTube, Pinterest, Threads, TikTok and Bluesky.
 
-Besides three options of plans, they have three additional and optional premium solutions: Listening (below), Premium Analytics and Employee Advocacy.
+Sprout Social has several plans, priced per seat. It also sells optional add-ons, including Social Insights (Listening, below, and Premium Analytics) and Employee Advocacy.
 
-<imageEmbed alt="Image" size="large" showBorder={false} figurePrefix="none" figure="Sprout Social has a Listening feature that allows you to build a deeper understanding of your audience, discover trends and apply insights from your social media in your business strategy" src="/uploads/rules/post-using-social-media-management-tools/PI_Listening_Competitive_Analysis_Performance_1000w.png" />
+<imageEmbed alt="Sprout Social Listening competitive analysis performance dashboard" size="large" showBorder={false} figurePrefix="none" figure="Sprout Social has a Listening feature that allows you to build a deeper understanding of your audience, discover trends and apply insights from your social media in your business strategy" src="/uploads/rules/post-using-social-media-management-tools/PI_Listening_Competitive_Analysis_Performance_1000w.png" />

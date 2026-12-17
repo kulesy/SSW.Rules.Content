@@ -12717,7 +12717,7 @@
 		"createdByEmail": "RebeccaLiu@ssw.com.au"
 	},
 	{
-		"file": "rules/do-you-make-external-links-clear/rule.md",
+		"file": "rules/indicate-external-links/rule.md",
 		"lastUpdated": "2021-04-18T22:45:23.163Z",
 		"lastUpdatedBy": "Brady Stroud [SSW]",
 		"lastUpdatedByEmail": "bradystroud@ssw.com.au",
@@ -12753,7 +12753,7 @@
 		"createdByEmail": "RebeccaLiu@ssw.com.au"
 	},
 	{
-		"file": "rules/do-you-put-all-essential-links-in-your-website-on-your-navigation-bar/rule.md",
+		"file": "rules/essential-links/rule.md",
 		"lastUpdated": "2015-02-19T12:01:42+11:00",
 		"lastUpdatedBy": "Rebecca Liu",
 		"lastUpdatedByEmail": "RebeccaLiu@ssw.com.au",
@@ -15453,7 +15453,7 @@
 		"createdByEmail": "TiagoAraujo@ssw.com.au"
 	},
 	{
-		"file": "rules/external-links-open-on-a-new-tab/rule.md",
+		"file": "rules/open-external-links/rule.md",
 		"lastUpdated": "2021-04-18T22:47:00.001Z",
 		"lastUpdatedBy": "Brady Stroud [SSW]",
 		"lastUpdatedByEmail": "bradystroud@ssw.com.au",

@@ -14,9 +14,10 @@ related:
   - rule: public/uploads/rules/use-output-caching/rule.mdx
   - rule: public/uploads/rules/use-a-cdn/rule.mdx
   - rule: public/uploads/rules/use-right-site-search-for-your-website/rule.mdx
-  - rule: public/uploads/rules/analyse-your-web-application-usage-with-application-insights/rule.mdx
+  - rule: public/uploads/rules/tools-to-analyse-web-application-usage/rule.mdx
   - rule: public/uploads/rules/use-robots-txt-effectively/rule.mdx
   - rule: public/uploads/rules/spike-in-azure-resource-costs/rule.mdx
+  - rule: public/uploads/rules/choose-cache-store/rule.mdx
 categories:
   - category: categories/websites-and-cms/rules-to-better-contentful.mdx
 archivedreason: null
@@ -57,7 +58,7 @@ The second count is what a real visitor costs once your caches are warm. If it m
 
 A local count proves the cache works on your machine. Production has real traffic, bots and cold starts, so keep the count running there too.
 
-Count at the HTTP client, because that is the one place that sees every call, whichever SDK or cache made it. Record the calls that reached the CMS separately from the ones the cache answered, and attach both as numbers to each request's telemetry. Because every request carries its route, you can then average the calls per page, find the most expensive page, and see whether a release changed it. See [Do you know how to set up Application Insights?](/how-to-set-up-application-insights) and [Do you know how to analyse your web application usage with Application Insights?](/analyse-your-web-application-usage-with-application-insights) for custom metrics.
+Count at the HTTP client, because that is the one place that sees every call, whichever SDK or cache made it. Record the calls that reached the CMS separately from the ones the cache answered, and attach both as numbers to each request's telemetry. Because every request carries its route, you can then average the calls per page, find the most expensive page, and see whether a release changed it. See [Do you know how to set up Application Insights?](/how-to-set-up-application-insights) and [Do you know the tools to analyze your web application usage?](/tools-to-analyse-web-application-usage) for custom metrics.
 
 Where your monitoring already records outgoing HTTP calls as dependencies, counting CMS calls per request is a query rather than new code. Check which HTTP clients [Application Insights collects automatically](https://learn.microsoft.com/en-us/azure/azure-monitor/app/opentelemetry-collect-detect) for your stack before writing a counter.
 
@@ -66,7 +67,7 @@ Check the daily total against the CMS usage page, because that is what you are b
 ## Cache in layers
 
 1. **Serve whole pages from a cache.** Static generation, incremental regeneration, [output caching](/use-output-caching) or a [CDN](/use-a-cdn) in front of the site all work. A repeat view served this way makes no CMS calls at all. See [Do you choose the right rendering strategy for your website?](/choose-site-generation-strategy), and for Next.js, [Do you know how to use NextJS caching system?](/use-nextjs-caching-system)
-2. **Cache shared content in the app.** Navigation, footer and site settings appear on every page. Fetch them once and reuse them from a cache that survives between requests and across servers, such as Redis
+2. **Cache shared content in the app.** Navigation, footer and site settings appear on every page. Fetch them once and reuse them from a cache that survives between requests and across servers, such as Redis. See [Do you choose the right cache store?](/choose-cache-store)
 3. **Clear the cache when content is published.** Use [Contentful webhooks](https://www.contentful.com/developers/docs/extensibility/webhooks/overview/) to clear the pages that changed. A short expiry that refetches "just in case" spends calls on content that has not changed
 
 ## Prove the cache is being read
